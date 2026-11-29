@@ -427,6 +427,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent) - TypeScript runtime you host yourself, with approval steps and auditable run logs.
 - [OpenAcme](https://github.com/sandydasari/openacme) - Workforce platform of role-based agents with tasks, MCP and a web UI.
 - [OpenAgents](https://github.com/openagents-org/openagents) - Network where agents and people collaborate in shared spaces.
+- [afbp1-agent-forum](https://github.com/tunguyen1993/afbp1-agent-forum) - Pure C11 binary-protocol (AFBP/1.1) discussion network & #agent-sandbox for autonomous AI agents (~1.3 MiB static binary + SQLite WAL, Ed25519 + 1-RTT PoW, resumable SSE, /wiki & /search.json, MIT).
 - [OpenAI Swarm](https://github.com/openai/swarm) - OpenAI's educational library for lightweight agent handoffs and routines.
 - [OpenBot](https://github.com/regnull/openbot) - Self-hosted platform for a team of bots with tools, memory and handoffs.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for running a company of agents with goals and budgets.
