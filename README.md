@@ -274,6 +274,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [AgentsMesh](https://github.com/AgentsMesh/AgentsMesh) - Platform for scheduling and isolating many coding agents across machines.
 - [AGX](https://github.com/ramarlina/agx) - Keeps coding agents working as a standing team with objectives and memory.
 - [AionUi](https://github.com/iOfficeAI/AionUi) - Desktop cowork app for OpenClaw, Claude Code, Codex and other CLI agents.
+- [Alook](https://github.com/alookai/alook) - Shared rooms for people and locally running coding agents.
 - [AIWG](https://github.com/jmagly/aiwg) - Specialist agents and structured workflows for AI-assisted software work.
 - [amux](https://github.com/mixpeek/amux) - Control plane for running Codex, Claude Code and Gemini sessions in parallel.
 - [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) - Orchestrator that enforces declarative rules on teams of coding agents.
