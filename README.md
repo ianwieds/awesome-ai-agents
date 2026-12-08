@@ -593,6 +593,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests.
 - [Hexis](https://github.com/Bevel-Software/Hexis) - Self-hosted hub to manage agent skills, tools and permissions across an org.
 - [iGPT](https://igpt.ai) - API that turns email threads into structured JSON for agents.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Ed25519 prepaid spend-only MCP servers, OpenAPI spec, and agent skill for virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with no crypto-withdrawal endpoints.
 - [joinly](https://github.com/joinly-ai/joinly) - Lets agents join and speak in video meetings.
 - [MCP Lens](https://github.com/labmimors/dsh-mcp-lens) - Searches a large catalog of MCP tools and loads schemas on demand.
 - [Metorial](https://github.com/metorial/metorial) - Connects models to many integrations through MCP, CLI and API.
