@@ -300,6 +300,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Opus Manager](https://github.com/yanauto/opus-manager) - Claude skill that delegates to cheaper CLIs and checks what they return.
 - [ORCH](https://github.com/oxgeneral/ORCH) - Terminal tool for running a team of coding agents in parallel.
 - [Ordewell](https://github.com/ordewell/ordewell) - Splits one goal into an ordered task plan for coding agents.
+- [ProPR](https://github.com/integry/propr) - Runs coding agents in parallel with a Docker container and Git worktree per GitHub issue.
 - [Stoneforge](https://github.com/stoneforge-ai/stoneforge) - Dashboard and runtime for coordinating coding agents from the web.
 - [Sudarshan](https://github.com/Suraj1235/sudarshan-superharness) - Deterministic, resumable multi-agent harness for coding work.
 - [SVRF](https://github.com/nybarius/SVRF) - Merge queue for swarms of coding agents.
