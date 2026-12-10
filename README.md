@@ -341,6 +341,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server that lets agents drive a browser through Playwright.
 - [Stagehand](https://github.com/browserbase/stagehand) - Browser automation SDK that mixes code with natural-language actions.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Browser API and sandbox for agents that you can host yourself.
+- [TinyFish](https://tinyfish.ai) - Web agent API that runs a goal in a cloud browser and returns JSON, plus search and fetch.
 - [Webcmd](https://github.com/agentrhq/webcmd) - Learns how to navigate a site once, then replays it as fixed CLI commands.
 
 ### Desktop and computer use
