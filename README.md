@@ -664,6 +664,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) - OpenTelemetry-based tracing and evaluation for LLM apps.
 - [Latitude](https://github.com/latitude-dev/latitude-llm) - Observability for agents that finds failures and checks the fixes.
 - [model-watchdog](https://github.com/feralghost/model-watchdog) - Rolls back an agent's config when its health check fails.
+- [noveum-trace](https://github.com/Noveum/noveum-trace) - Python SDK that traces LLM calls and agents, with LangChain, CrewAI, LiveKit and Pipecat support.
 - [Observatory](https://github.com/The-Context-Company/observatory) - OpenTelemetry packages for agent frameworks plus a local trace viewer.
 - [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Dashboard for OpenClaw agents with token use and session tracking.
 - [Opik](https://github.com/comet-ml/opik) - Comet's open-source tracing and evaluation for LLM apps and agents.
