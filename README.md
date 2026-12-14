@@ -94,6 +94,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Google ADK](https://github.com/google/adk-python) - Google's code-first toolkit to build, evaluate and deploy agents.
 - [Haystack](https://github.com/deepset-ai/haystack) - Pipeline framework from deepset for retrieval, RAG and agent applications.
 - [Hector](https://github.com/verikod/hector) - Go platform for agents built on the A2A protocol.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - CLI-first TypeScript agent that plans and runs tasks from the terminal with MCP, skills and personas.
 - [Kite](https://github.com/beevr-labs/Kite) - Lightweight agent framework with safety, memory and several reasoning modes.
 - [KodeAgent](https://github.com/barun-saha/kodeagent) - Minimal agent engine with ReAct and code-executing agents.
 - [Lagent](https://github.com/InternLM/lagent) - Lightweight framework from InternLM for building LLM agents.
