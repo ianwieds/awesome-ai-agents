@@ -518,6 +518,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [SARA](https://github.com/Alessandro114/sara) - Self-hosted WhatsApp agent with presets for different industries.
 - [Social Daily Poster](https://github.com/dimamak/sdp) - Agent that writes and schedules a daily social media post.
 - [Toprank](https://github.com/nowork-studio/notfair-plugin) - SEO, search ads and marketing skills for coding agents.
+- [Vidmoat](https://vidmoat.com/) - Hosted video editor where an agent applies plain-English edit requests to a timeline.
 - [Web3 GPT](https://github.com/Markeljan/web3gpt) - Writes and deploys smart contracts from natural language.
 - [wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa) - Visual automation agent for WeChat on macOS.
 - [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) - Claude Code skill for stock analysis from SEC filings and market data.
