@@ -757,6 +757,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Promptly](https://www.trypromptly.com/) - No-code builder for generative AI apps and agents.
 - [Relevance AI](https://relevanceai.com) - Platform for building teams of agents for sales, support and research.
 - [Taskade](https://www.taskade.com/) - Workspace for building agents, workflows and small apps.
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Open-source workspace where agents run business records and workflows, with human approval.
 - [Wordware](https://www.wordware.ai) - Hosted IDE where domain experts and engineers build task-specific agents.
 - [Zapier Agents](https://zapier.com/agents) - Agents that act across thousands of connected apps through Zapier.
 
