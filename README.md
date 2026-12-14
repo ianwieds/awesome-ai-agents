@@ -422,6 +422,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Markus](https://github.com/markus-global/markus) - Platform for building agent teams with roles and a manager view.
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) - Multi-agent framework that assigns software-company roles to cooperating agents.
 - [Mission Control](https://github.com/MeisnerDan/mission-control) - Task board for a solo founder who hands work to agents.
+- [Muxflow](https://github.com/gal064/muxflow) - Supervises parallel coding-agent sessions in tmux on local and SSH hosts.
 - [NarraNexus](https://github.com/NetMindAI-Open/NarraNexus) - Framework for groups of agents that work through shared interaction.
 - [Okto-Nexus](https://github.com/OktoLabsAI/okto-nexus) - Local MCP hub for agent teams with messaging, handoffs and governance.
 - [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent) - TypeScript runtime you host yourself, with approval steps and auditable run logs.
