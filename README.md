@@ -476,6 +476,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Agentic model for end-to-end data science work.
 - [Dot](https://www.getdot.ai/) - Data assistant that answers business questions from your warehouse.
 - [Hex](https://hex.tech) - Data workspace with agents that write SQL and Python for analysis.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes connected marketing data and builds dashboards.
 - [Julius AI](https://julius.ai) - Data analysis agent for spreadsheets and files.
 - [Kadoa](https://www.kadoa.com/) - Agents that extract and monitor web data for finance teams.
 - [Kapso](https://github.com/Leeroo-AI/kapso) - Long-running agents that tune AI and data systems from experience.
