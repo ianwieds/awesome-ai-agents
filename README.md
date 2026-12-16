@@ -673,6 +673,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 
 ### Evaluation and testing
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Pytest plugin that checks recorded agent traces offline, with no LLM judge.
 - [AgentLeak](https://github.com/yagobski/agentleak) - Privacy tests that catch data leaks through agent tool calls and memory.
 - [AgentSkeptic](https://github.com/jwekavanagh/agentskeptic) - Verifies real system state to catch agent workflows that fail quietly.
 - [CIAgent](https://github.com/suniel12/ciagent) - Checks how stable an agent's eval results are across repeated runs.
