@@ -351,6 +351,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Fazm](https://github.com/mediar-ai/fazm) - Voice-driven computer-use agent for macOS.
 - [jevme](https://github.com/danielyedaniel/jevme) - Voice agent that acts in any macOS app while you talk.
 - [Moching](https://github.com/moching-ai-dev/moching) - Agent that controls a whole PC through screen perception and many tools.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first desktop agent that operates apps, the browser and files with approvals.
 - [UFO](https://github.com/microsoft/UFO) - Microsoft agent that operates Windows apps through their user interface.
 
 ## General-purpose agents
