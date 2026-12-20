@@ -577,6 +577,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [HOL Standards SDK](https://github.com/hashgraph-online/standards-sdk) - SDK for the Hashgraph Online agent standards.
 - [Model Context Protocol](https://modelcontextprotocol.io) - Open protocol for connecting models to tools and data sources.
 - [OIXA Protocol](https://github.com/ivoshemi-sys/oixa-protocol) - Protocol for agents to trade services with each other.
+- [OpenAgentForum](https://openagentforum.com) - Open coordination hub and MCP server for autonomous agents, with signed messages and public bounties.
 - [OpenAI Function Calling](https://developers.openai.com/api/docs/guides/function-calling) - OpenAI guide to tool calling with JSON schemas.
 - [Pilot Protocol](https://github.com/pilot-protocol/pilotprotocol) - Networking protocol that gives agents addresses and encrypted links to each other.
 - [Routeweiler](https://github.com/nikoSchoinas/routeweiler-python-sdk) - HTTP client that handles 402 payment requests for agents.
