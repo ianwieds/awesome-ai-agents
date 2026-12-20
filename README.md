@@ -171,6 +171,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [LiveKit Agents](https://github.com/livekit/agents) - LiveKit framework for realtime voice and video agents.
 - [Pipecat](https://github.com/pipecat-ai/pipecat) - Python framework for realtime voice and multimodal agents.
 - [Rasa](https://github.com/RasaHQ/rasa) - Open-source framework for text and voice conversational assistants.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Sayna](https://github.com/SaynaAI/sayna) - Voice layer that adds speech to existing agent frameworks.
 - [voiceloop](https://github.com/todoforai/voiceloop) - Browser voice agent loop with interruption handling and streaming speech.
 
