@@ -638,6 +638,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 
 ### Model gateways
 
+- [Ace Data Cloud](https://docs.acedata.cloud/en/introduction) - Model gateway for agent tool calling and asynchronous media generation.
 - [Bifrost](https://github.com/maximhq/bifrost) - Go gateway for model providers with routing, failover and MCP support.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Gateway and SDK that call many LLM APIs in one format with cost tracking.
 - [Manifest](https://github.com/mnfst/llm-gateway) - Gateway that connects agents and harnesses to many model providers.
