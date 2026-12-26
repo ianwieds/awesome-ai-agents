@@ -753,6 +753,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Lutra AI](https://lutra.ai/) - Builds AI workflows and apps from chat instructions.
 - [Magic Loops](https://magicloops.dev/) - Builds small personal automations from plain-language descriptions.
 - [Make](https://make.com) - Visual automation platform with AI agents that call your connected apps.
+- [Octopus Prime](https://octopusprimeai.com) - Platform for agents that work on computers you own, in your apps; risky steps wait for your OK.
 - [Ontheia](https://github.com/Ontheia/ontheia) - Self-hosted multi-user agent platform with MCP tools and workflows.
 - [Promptly](https://www.trypromptly.com/) - No-code builder for generative AI apps and agents.
 - [Relevance AI](https://relevanceai.com) - Platform for building teams of agents for sales, support and research.
