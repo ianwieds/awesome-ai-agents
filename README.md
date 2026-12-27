@@ -430,6 +430,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [OpenAI Swarm](https://github.com/openai/swarm) - OpenAI's educational library for lightweight agent handoffs and routines.
 - [OpenBot](https://github.com/regnull/openbot) - Self-hosted platform for a team of bots with tools, memory and handoffs.
 - [Paperclip](https://github.com/paperclipai/paperclip) - Open-source app for running a company of agents with goals and budgets.
+- [Plex AI](https://github.com/pnetcloud/plex-ai) - Coordinates coding subagents with separate models for implementation and review.
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Low-code multi-agent framework for building self-improving agent teams.
 - [pydantic-collab](https://github.com/Unfold-Security/pydantic-collab) - Declarative multi-agent orchestration on Pydantic AI.
 - [Quorum](https://github.com/Detrol/quorum-cli) - CLI that runs structured debates between several models.
