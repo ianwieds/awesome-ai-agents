@@ -772,6 +772,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Phind](https://www.phind.com/) - AI search and answer assistant for developers.
 - [Q, ChatGPT for Slack](https://q-bot.suchica.com/) - Slack app that brings a ChatGPT assistant into channels and DMs.
 - [Saga](https://saga.so/ai) - Notes and tasks workspace with a built-in AI assistant.
+- [Sofia](https://www.sofia-post.com/en) - Social assistant that drafts captions from photos and schedules posts via WhatsApp.
 
 ### Chat interfaces
 
