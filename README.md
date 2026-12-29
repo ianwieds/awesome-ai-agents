@@ -612,6 +612,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [AgentBox](https://github.com/madarco/agentbox) - Runs several agents side by side in sandboxed VMs with one command.
 - [AgentRun](https://github.com/tjmlabs/AgentRun) - Python library for running model-generated code inside Docker.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent builder that gives every agent its own microVM sandbox.
+- [Cantainer](https://github.com/cantainer/cantainer) - Runs agent tools and MCP servers in rootless sandboxes with per-executable permissions.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source cloud sandboxes where agents run code and tools in isolation.
 - [Greywall](https://github.com/GreyhavenHQ/greywall) - Sandbox for coding agents that blocks everything by default, enforced by the kernel.
 - [Vetto](https://github.com/shleder/vetto) - Daemon-less OS sandbox for coding agents such as Codex and Claude Code.
