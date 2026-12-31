@@ -384,6 +384,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [PersonalJarvis](https://github.com/PersonalJarvis/PersonalJarvis) - Local voice assistant that runs your agents and coding CLIs.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Records your screen and audio locally so agents can use your history.
 - [Talon](https://github.com/thefalconry/talon) - Agent harness with pluggable backends for chat apps such as Telegram and Discord.
+- [Taskuary](https://github.com/ldbumble/taskuary) - Runs agents on tasks from email, chats, and tickets, with draft replies for review.
 - [Thursday](https://github.com/cgoinglove/thursday-agent) - Voice assistant that hands work to bots in a browser, shell and your files.
 - [TITAN](https://github.com/Djtony707/TITAN) - Open-source system for autonomous work with tools, memory and approvals.
 - [TrashClaw](https://github.com/Scottcjn/trashclaw) - Zero-dependency local agent that runs on old hardware.
