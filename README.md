@@ -806,6 +806,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Docket AI](https://docketai.net/) - Sales engineering agent that answers technical questions in B2B deals.
 - [Duckie AI](https://duckie.ai/) - Customer support agents that resolve tickets.
 - [Intercom Fin](https://fin.ai) - Customer service agent that answers tickets from your help content.
+- [FeedLog](https://feedlog.ai/) - Open-source AI customer support platform that answers questions inside your product, hands unresolved chats to a shared inbox, and captures feature requests from support conversations. Available as a hosted service or self-hosted.
 - [Questflow](https://questflow.ai) - Finance agent that automates accounting and reporting tasks.
 - [WorkBot](https://workhub.ai/) - Support chatbot that answers customers from your knowledge base.
 
