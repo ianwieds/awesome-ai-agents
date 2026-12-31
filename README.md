@@ -771,6 +771,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 - [Microsoft Copilot](https://copilot.microsoft.com) - Microsoft's assistant for the web, Windows and Microsoft 365.
 - [Phind](https://www.phind.com/) - AI search and answer assistant for developers.
 - [Q, ChatGPT for Slack](https://q-bot.suchica.com/) - Slack app that brings a ChatGPT assistant into channels and DMs.
+- [remio](https://www.remio.ai/) - Desktop AI agent that turns files, meetings, and emails into editable Office files.
 - [Saga](https://saga.so/ai) - Notes and tasks workspace with a built-in AI assistant.
 
 ### Chat interfaces
