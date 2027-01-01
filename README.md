@@ -814,6 +814,7 @@ Every link was checked when it was added, and every GitHub project on the list h
 ### Courses and guides
 
 - [AgentLoop](https://github.com/mnifzied-create/agentloop) - Readable Claude agent starter with streaming and tool use in Next.js.
+- [AI Agent Frameworks Compared](https://aiagentsearch.ai/ai-agent-frameworks-compared.html) - Guide comparing ten agent frameworks on licence, human approval, tracing, MCP and A2A.
 - [Awesome Agents Newsletter](https://awesomeagents.ai) - Site with news and reviews of agents and agent tools.
 - [awesome-agent-architecture](https://github.com/hardness1020/learn-agent-architecture) - Lessons that build an AI agent from scratch, section by section.
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Anthropic notebooks with recipes for tools, agents and retrieval.
